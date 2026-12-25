@@ -8,8 +8,6 @@
 
 <img src="assets/pixel-frame.svg" width="100%" alt="" />
 
-<p align="center"><sub>DEMO PLAY · press any key to continue</sub></p>
-
 <img src="assets/px-projects.svg" width="100%" alt="PROJECTS" />
 
 | | | |
