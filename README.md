@@ -4,7 +4,7 @@
 
 <img src="assets/pixel-frame.svg" width="100%" alt="" />
 
-<img src="assets/terminal.svg" width="100%" alt="Animated terminal: Dharani commits a hybrid BM25 + dense retriever, pushes it, then asks a RAG pipeline how it chunks a PDF and gets an answer with a citation" />
+<img src="assets/typing.svg" width="100%" alt="Typing animation: Building agentic AI that actually remembers, then LangGraph, RAG, FastAPI, React and Postgres, then B.Tech AI and ML, Coimbatore, class of 2028" />
 
 <img src="assets/pixel-frame.svg" width="100%" alt="" />
 
