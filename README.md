@@ -27,7 +27,7 @@
 |:--:|:--:|
 | <a href="https://lilviaa.com"><img src="assets/client-lilviaa.svg" width="256" alt="LILVIAA client site card: lilviaa.com, kids' clothing for 6M-6Y, live site"></a> | <a href="https://thetuskandtrunk.com"><img src="assets/client-tusk.svg" width="256" alt="TUSK &amp; TRUNK client site card: thetuskandtrunk.com, premium kidswear and co-ord sets, live site"></a> |
 
-**ARC VEX STUDIO** · five live client sites · custom websites and business software · kids' clothing and co-ord set storefronts like the two above, built and shipped end to end · [arcvex.in](https://arcvex.in)
+**ARCVEX STUDIO** · five live client sites · custom websites and business software · kids' clothing and co-ord set storefronts like the two above, built and shipped end to end · [arcvex.in](https://arcvex.in)
 
 <img src="assets/px-activity.svg" width="100%" alt="ACTIVITY" />
 
