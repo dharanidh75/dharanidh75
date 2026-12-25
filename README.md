@@ -16,18 +16,16 @@
 |:--:|:--:|:--:|
 | <a href="https://github.com/dharanidh75/RESHUB"><img src="https://opengraph.githubassets.com/1/dharanidh75/RESHUB" width="256" alt="ResHub repository card"></a> | <a href="https://github.com/dharanidh75/RAG-PDF-ASSISTANT-1-"><img src="https://opengraph.githubassets.com/1/dharanidh75/RAG-PDF-ASSISTANT-1-" width="256" alt="AURA RAG repository card"></a> | <a href="https://github.com/dharanidh75/filerag-memory"><img src="https://opengraph.githubassets.com/1/dharanidh75/filerag-memory" width="256" alt="FileRAG repository card"></a> |
 | **▸ RESHUB**<br/><sub>agent RAG workspace</sub> | **▸ AURA RAG**<br/><sub>hybrid retrieval, cited</sub> | **▸ FILERAG**<br/><sub>1,000+ turn memory</sub> |
-| <a href="https://github.com/dharanidh75/SIA"><img src="https://opengraph.githubassets.com/1/dharanidh75/SIA" width="256" alt="SIA repository card"></a> | <a href="https://github.com/dharanidh75/medcode_agent"><img src="https://opengraph.githubassets.com/1/dharanidh75/medcode_agent" width="256" alt="MedCode Assist repository card"></a> | <a href="https://github.com/dharanidh75/croonfit"><img src="https://opengraph.githubassets.com/1/dharanidh75/croonfit" width="256" alt="croonfit repository card"></a> |
-| **▸ SIA / SAILP**<br/><sub>LangGraph tutor</sub> | **▸ MEDCODE**<br/><sub>ICD-10 from notes</sub> | **▸ CROONFIT**<br/><sub>client storefront</sub> |
+| <a href="https://github.com/dharanidh75/SIA"><img src="https://opengraph.githubassets.com/1/dharanidh75/SIA" width="256" alt="SIA repository card"></a> | <a href="https://github.com/dharanidh75/medcode_agent"><img src="https://opengraph.githubassets.com/1/dharanidh75/medcode_agent" width="256" alt="MedCode Assist repository card"></a> | |
+| **▸ SIA / SAILP**<br/><sub>LangGraph tutor</sub> | **▸ MEDCODE**<br/><sub>ICD-10 from notes</sub> | |
 
 <img src="assets/px-client.svg" width="100%" alt="CLIENT WORK" />
 
-<img src="assets/px-deploy.svg" width="100%" alt="Animated pixel terminal: a deploy of thetuskandtrunk.com, vite build, supabase db push, vercel --prod, health check 200, then LIVE AT THETUSKANDTRUNK.COM" />
+| | | |
+|:--:|:--:|:--:|
+| <a href="https://lilviaa.com"><img src="assets/client-lilviaa.svg" width="256" alt="LILVIAA client site card: lilviaa.com, kids' clothing for 6M-6Y, live site"></a> | <a href="https://thetuskandtrunk.com"><img src="assets/client-tusk.svg" width="256" alt="TUSK &amp; TRUNK client site card: thetuskandtrunk.com, premium kidswear and co-ord sets, live site"></a> | <a href="https://croonfit.vercel.app"><img src="assets/client-croonfit.svg" width="256" alt="CROONFIT client site card: croonfit.vercel.app, apparel storefront, retail and wholesale, live site"></a> |
 
-| | |
-|:--:|:--:|
-| <a href="https://lilviaa.com"><img src="assets/client-lilviaa.svg" width="256" alt="LILVIAA client site card: lilviaa.com, kids' clothing for 6M-6Y, live site"></a> | <a href="https://thetuskandtrunk.com"><img src="assets/client-tusk.svg" width="256" alt="TUSK &amp; TRUNK client site card: thetuskandtrunk.com, premium kidswear and co-ord sets, live site"></a> |
-
-**ARCVEX STUDIO** · five live client sites · custom websites and business software · kids' clothing and co-ord set storefronts like the two above, built and shipped end to end · [arcvex.in](https://arcvex.in)
+**ARC VEX STUDIO** · five live client sites · custom websites and business software · apparel and kidswear storefronts like the three above, built and shipped end to end · [arcvex.in](https://arcvex.in)
 
 <img src="assets/px-activity.svg" width="100%" alt="ACTIVITY" />
 
